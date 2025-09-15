@@ -18,7 +18,7 @@ import setuptools
 
 
 _deps = [
-    "transformers>=4.43.0,<=4.43.3",
+    "transformers>=4.43.0,<=4.56.1",
     "torch",
     "sentencepiece",
     "descript-audio-codec",
